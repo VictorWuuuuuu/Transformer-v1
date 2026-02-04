@@ -30,16 +30,15 @@ data/processed/*
 !data/processed/sample.txt
 !data/processed/train_text.txt
 
-# Model artifacts
+# Model artifacts (ignore weights)
+artifacts/*
+!artifacts/tokenizer/
+!artifacts/tokenizer/**
+
+# Explicitly ignore model weights
 artifacts/model.pt
 artifacts/*.ckpt
 artifacts/*.pth
-
-
-# Tokenizer artifacts 
-!artifacts/tokenizer/
-!artifacts/tokenizer/vocab.json
-!artifacts/tokenizer/merges.txt
 
 # Logs / outputs
 logs/

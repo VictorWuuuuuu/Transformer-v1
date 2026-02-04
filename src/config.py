@@ -1,4 +1,3 @@
-# src/config.py
 from dataclasses import dataclass
 
 @dataclass(frozen=True)
@@ -13,7 +12,7 @@ class TrainConfig:
     batch_size: int = 64
     block_size: int = 256
     max_iters: int = 5_000
-    eval_interval: int = 500        # <-- important (you had a bug in notebook)
+    eval_interval: int = 500   
     eval_iters: int = 200
     learning_rate: float = 3e-4
     seed: int = 1337
