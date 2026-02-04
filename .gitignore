@@ -1,0 +1,56 @@
+# Python / virtual env
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.eggs/
+.venv/
+venv/
+ENV/
+env/
+
+# Jupyter / notebooks
+.ipynb_checkpoints/
+
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Data (DO NOT COMMIT RAW DATA)
+data/raw/*
+!data/raw/.gitkeep
+
+# Processed data (optional)
+# Keep small samples only
+data/processed/*
+!data/processed/sample.txt
+!data/processed/train_text.txt
+
+# Model artifacts
+artifacts/model.pt
+artifacts/*.ckpt
+artifacts/*.pth
+
+
+# Tokenizer artifacts 
+!artifacts/tokenizer/
+!artifacts/tokenizer/vocab.json
+!artifacts/tokenizer/merges.txt
+
+# Logs / outputs
+logs/
+*.log
+
+# Training outputs / caches
+wandb/
+lightning_logs/
+mlruns/
+tensorboard/
+
+# Colab / temporary files
+*.zip
+*.tar.gz
